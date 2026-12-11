@@ -60,9 +60,12 @@ var beamTimer = new _timer(function(time) {
 function start() {
 	if (window.alt1) {
 var teste = a1lib.bindfullrs();
-alert(teste ? "CAPTURA OK" : "CAPTURA FALHOU");
-console.log("Captura:", teste ? teste.width + "x" + teste.height : "FALHOU");
-console.log("Imagem HP:", zero_hp.img ? zero_hp.img.width + "x" + zero_hp.img.height : "NÃO CARREGOU");
+
+$("#beam_timer").html(
+    teste
+        ? "CAPTURA OK: " + teste.width + "x" + teste.height
+        : "CAPTURA FALHOU"
+);
 		setInterval(function(time) {
 			if (!running && find()) {
 				running = true;
